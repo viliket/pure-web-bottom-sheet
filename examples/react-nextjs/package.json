@@ -7,14 +7,14 @@
     "export": "next export"
   },
   "dependencies": {
-    "next": "^16.3.6",
+    "next": "^16.5.3",
     "pure-web-bottom-sheet": "*",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.3",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.2.7",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
